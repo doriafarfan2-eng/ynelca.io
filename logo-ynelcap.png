@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nosotros | YNELCAP</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/about.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+         HEADER / NAVBAR
+    ========================= -->
+    <header class="header">
+      <nav class="navbar container">
+        <div class="navbar__logo">
+          <h1>YNELCAP</h1>
+        </div>
+
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="index.html" data-i18n="about.navc.inicio">Inicio</a>
+          </li>
+        </ul>
+
+        <div class="navbar__lang">
+          <button class="lang-btn active" data-lang="es">ES</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+                <button class="navbar__toggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <!-- =========================
+         HERO
+    ========================= -->
+    <section class="hero hero--nosotros">
+      <div class="hero__overlay"></div>
+
+      <div class="hero__container">
+        <img
+          src="../assets/logo-ynelcap.png"
+          alt="YNELCAP"
+          class="hero__logo"
+        />
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTENIDO
+    ========================= -->
+    <main class="nosotros">
+      <!-- Reseña -->
+      <section class="nosotros__section">
+        <h2 class="nosotros__title" data-i18n="about.review.title">Reseña</h2>
+        <p data-i18n="about.review.text">
+          Ynelcap con experiencia operativa destacando su aporte al desarrollo
+          de proyectos en el sector público y privado. Centrándose en mitigar y
+          gestionar actividades de construcción civil y amenazas de materiales
+          peligrosos como AXO, UXO, ERW. Comprometidos con rigor y calidad,
+          siendo nuestro principal objetivo satisfacer las necesidades de la
+          sociedad con profesionalidad y un constante afán de superación.
+        </p>
+      </section>
+
+      <!-- Historia -->
+      <section class="nosotros__section">
+        <h2 class="nosotros__title" data-i18n="about.history.title">
+          Historia
+        </h2>
+        <p data-i18n="about.history.text">
+          Ynelcap se estableció en noviembre del 2018, brindando servicios de
+          consultoría y asesoramiento con gestión integral en proyectos de
+          arquitectura e ingeniería civil, elaboración de expedientes para
+          polvorines, disposición final de EMR y capacitación HAZMAT bajo normas
+          internacionales.
+        </p>
+      </section>
+
+      <section class="timeline">
+        <h2 class="nosotros__title" data-i18n="about.line.titulo">Nuestra trayectoria</h2>
+
+        <div class="timeline__container">
+          <div class="timeline__item">
+            <span class="timeline__dot"></span>
+
+            <span class="timeline__year" data-i18n="about.line.a1">2018</span>
+            <div class="timeline__content">
+              <h4 data-i18n="about.line.subt1">Fundación de YNELCAP</h4>
+              <p data-i18n="about.line.txt1">
+                Inicio de operaciones con servicios de consultoría y
+                asesoramiento en proyectos de construcción civil y gestión de
+                riesgos.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__dot"></span>
+
+            <span class="timeline__year" data-i18n="about.line.a2">2019</span>
+            <div class="timeline__content">
+              <h4 data-i18n="about.line.subt2">Expansión técnica</h4>
+              <p data-i18n="about.line.txt2"> 
+                Desarrollo de expedientes técnicos para polvorines y proyectos
+                especializados en disposición final de materiales peligrosos.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__dot"></span>
+
+            <span class="timeline__year" data-i18n="about.line.a3">2021</span>
+            <div class="timeline__content">
+              <h4 data-i18n="about.line.subt3">Certificaciones internacionales</h4>
+              <p data-i18n="about.line.txt3">
+                Implementación de estándares HAZMAT US OSHA 29CFR 1910.120(q) y
+                NFPA 470 en nuestros procesos.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <span class="timeline__dot"></span>
+
+            <span class="timeline__year" data-i18n="about.line.a4">2025</span>
+            <div class="timeline__content">
+              <h4 data-i18n="about.line.subt4">Consolidación y liderazgo</h4>
+              <p data-i18n="about.line.txt4">
+                Empresa consolidada en soluciones integrales de ingeniería,
+                construcción civil y gestión de materiales peligrosos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visión y Misión -->
+      <section class="nosotros__cards">
+        <div class="nosotros__card">
+          <h3 data-i18n="about.vision.title">Visión</h3>
+          <p data-i18n="about.vision.text">
+            Ser reconocidos como una empresa sólida y eficiente, contribuyendo
+            al desarrollo del país mediante obras de alto estándar de calidad,
+            seguridad y cuidado del medio ambiente.
+          </p>
+        </div>
+
+        <div class="nosotros__card">
+          <h3 data-i18n="about.mission.title">Misión</h3>
+          <p data-i18n="about.mission.text">
+            Satisfacer las necesidades de nuestros clientes antes, durante y
+            después del proyecto, generando relaciones duraderas basadas en
+            experiencia, profesionalismo y cumplimiento normativo.
+          </p>
+        </div>
+      </section>
+
+      <!-- Por qué nosotros -->
+      <section class="nosotros__why">
+        <h1 data-i18n="about.why.title">¿Por qué trabajar con nosotros?</h1>
+        <br />
+        <p data-i18n="about.why.text">
+          Ofrecemos una gama integral en la industria de servicios y soluciones
+          acorde a las realidades que cubren todos los aspectos relacionados a
+          los servicios ofrecidos, cumpliendo con regulaciones nacionales e
+          internacionales, brindando la conﬁanza y seguridad de que están
+          recibiendo el mejor asesoramiento y servicios posibles para abordar
+          cualquier proyecto.
+        </p>
+      </section>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================= -->
+    <footer class="footer">
+      <div class="footer__content">
+        <!-- Logo -->
+        <div class="footer__logo-box">
+          <img src="../assets/logo-ynelcap.png" alt="YNELCAP" />
+          <span class="footer__slogan" data-i18n="footer.slogan">
+            Ingeniería & Gestión de Riesgos
+          </span>
+        </div>
+
+        <!-- Navegación -->
+        <nav class="footer__nav">
+          <ul>
+            <li><a href="index.html" data-i18n="fnav.inicio">Inicio</a></li>
+          </ul>
+        </nav>
+
+        <!-- Info -->
+        <div class="footer__info">
+          <p>
+            <strong data-i18n="footer.locationlabel">Ubicación:</strong><br />
+            <span data-i18n="footer.locationvalue">
+              Calle uno principal 456 La Legua Catacaos - Piura
+            </span>
+          </p>
+          <p>
+            <strong>Email:</strong><br />
+            ventas@ynelcap.com
+          </p>
+          <p>
+            <strong>Web:</strong><br />
+            www.ynelcap.com
+          </p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        © 2025 YNELCAP. Todos los derechos reservados.
+      </div>
+    </footer>
+  </body>
+      <script src="js/script.js"></script>
+</html>

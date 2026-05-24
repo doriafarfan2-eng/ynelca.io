@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>YNELCAP | Sitio Oficial</title>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <header class="header">
+      <nav class="navbar container">
+        <!-- Logo -->
+        <div class="navbar__logo">
+          <h1>YNELCAP</h1>
+        </div>
+
+        <!-- Menú principal -->
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="#nosotros" data-slide="1" data-target="nosotros" data-i18n="nav.about">Nosotros</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#servicios" data-slide="2" data-target="servicios" data-i18n="nav.services">Servicios</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#contacto" data-slide="3" data-target="contacto" data-i18n="nav.footer">Contáctanos</a>
+          </li>
+        </ul>
+
+        <!-- Idiomas -->
+        <div class="navbar__lang">
+          <button class="lang-btn active" id="lang-es" data-lang="es">
+            ES
+          </button>
+          <button class="lang-btn" id="lang-en" data-lang="en">EN</button>
+        </div>
+        <button class="navbar__toggle" aria-label="Abrir menú">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <nav class="vertical-nav">
+      <button class="dot active" data-target="0"></button>
+      <button class="dot" data-target="1"></button>
+      <button class="dot" data-target="2"></button>
+      <button class="dot" data-target="3"></button>
+    </nav>
+    <!-- HERO -->
+    <main class="vertical-slider">
+      <div class="slider">
+        <section class="slide slide-1 hero active" data-index="0" id="inicio">
+          <!-- Overlay opcional para contraste -->
+          <div class="hero__overlay"></div>
+
+          <!-- Contenido del hero -->
+          <div class="hero__content container">
+            <!-- Isotipo / Logo -->
+            <img class="hero__logo" src="assets/logo.png" alt="YNELCAP" />
+
+            <!-- Título principal -->
+            <h1 class="hero__title" data-i18n="hero.title">
+              Soluciones especializadas en proyectos de alto riesgo
+            </h1>
+
+            <!-- Subtítulo -->
+            <p class="hero__subtitle" data-i18n="hero.subtitle">
+              Cumplimos los más estrictos estándares de seguridad nacionales.
+            </p>
+
+            <!-- CTA -->
+            <a href="#" data-slide="2" class="hero__cta" data-i18n="hero.cta">
+              Conoce nuestros servicios
+            </a>
+          </div>
+        </section>
+
+        <!-- NOSOTROS -->
+        <section class="slide slide-2 about" data-index="1" id="nosotros">
+          <!-- Overlay opcional -->
+          <div class="about__overlay"></div>
+
+          <div class="about__content container">
+            <!-- Título -->
+            <h2 class="about__title" data-i18n="nosotros.title">
+              ¿Quiénes somos?
+              <span class="about__line"></span>
+            </h2>
+
+            <!-- Texto -->
+            <p class="about__text" data-i18n="nosotros.text1">
+              YNELCAP cuenta con experiencia operativa, destacando su aporte al
+              desarrollo de proyectos en el sector público y privado, centrados
+              en la gestión de actividades de construcción civil y amenazas de
+              materiales peligrosos como AXO, UXO y ERW.
+            </p>
+
+            <!-- Botón -->
+            <a href="nosotros.html" class="about__cta" data-i18n="nosotros.cta">
+              Más info
+            </a>
+          </div>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section class="slide slide-3 services" data-index="2" id="servicios">
+          <div class="services__container">
+            <header class="services__header">
+              <h2 class="services__title" data-i18n="services.title">
+                Nuestros servicios
+              </h2>
+              <p class="services__subtitle" data-i18n="services.subtitle">
+                Soluciones especializadas en ingeniería, seguridad y gestión de
+                riesgos.
+              </p>
+            </header>
+
+            <div class="services__controls">
+              <button
+                class="services__arrow services__arrow--left"
+                aria-label="Anterior"
+              >
+                &#10094;
+              </button>
+
+              <button
+                class="services__arrow services__arrow--right"
+                aria-label="Siguiente"
+              >
+                &#10095;
+              </button>
+            </div>
+
+            <div class="services__carousel">
+              <!-- Servicio 1 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.consultoria.title"
+                >
+                  Consultoría en proyectos de ingeniería civil
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.consultoria.description"
+                >
+                  Asesoramiento técnico y gestión integral de proyectos.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="consultoria"
+                    data-i18n="services.consultoria.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.consultoria.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 2 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.civil.title"
+                >
+                  Desarrollo de infraestructuras de construcción civil
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.civil.description"
+                >
+                  Planificación, ejecución y supervisión de obras civiles.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="infraestructura"
+                    data-i18n="services.civil.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.civil.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 3 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.geofisicos.title"
+                >
+                  Estudios geofísicos de ingeniería civil
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.geofisicos.description"
+                >
+                  Análisis del subsuelo para proyectos de infraestructura.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="geofisica"
+                    data-i18n="services.geofisicos.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.geofisicos.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 4 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.expedientes.title"
+                >
+                  Elaboración de expedientes técnicos
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.expedientes.description"
+                >
+                  Documentación técnica para proyectos de ingeniería civil.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="expedientes"
+                    data-i18n="services.expedientes.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.expedientes.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 5 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.demolicion.title"
+                >
+                  Demoliciones con explosivos
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.demolicion.description"
+                >
+                  Demolición controlada de estructuras con altos estándares de
+                  seguridad.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="demoliciones"
+                    data-i18n="services.demolicion.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.demolicion.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 6 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.evaluacion.title"
+                >
+                  Evaluación de riesgos EMR y municiones (UXO – AXO)
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.evaluacion.description"
+                >
+                  Identificación y análisis de riesgos por materiales
+                  explosivos.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="evaluacion_emr"
+                    data-i18n="services.evaluacion.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.evaluacion.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 7 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.mitigacion.title"
+                >
+                  Mitigación y disposición final de EMR (UXO – AXO)
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.mitigacion.description"
+                >
+                  Gestión segura y controlada de municiones convencionales.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="mitigacion_emr"
+                    data-i18n="services.mitigacion.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.mitigacion.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 8 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.capacitaciones.title"
+                >
+                  Capacitaciones y certificaciones MATPEL – HAZMAT
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.capacitaciones.description"
+                >
+                  Formación especializada en manejo de materiales peligrosos.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="capacitaciones"
+                    data-i18n="services.capacitaciones.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.capacitaciones.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+
+              <!-- Servicio 9 -->
+              <article class="service-card">
+                <h3
+                  class="service-card__title"
+                  data-i18n="services.polvorines.title"
+                >
+                  Autorización y gestión de polvorines
+                </h3>
+                <p
+                  class="service-card__description"
+                  data-i18n="services.polvorines.description"
+                >
+                  Elaboración de expedientes y cumplimiento normativo.
+                </p>
+                <div class="service-card__actions">
+                  <a
+                    href="#"
+                    class="btn btn--outline btn-more-info"
+                    data-service="polvorines"
+                    data-i18n="services.polvorines.cta"
+                    >Más información</a
+                  >
+                  <a
+                    href="https://wa.me/51984785231"
+                    target="_blank"
+                    class="btn btn--whatsapp"
+                    data-i18n="services.polvorines.wsp"
+                  >
+                    Consultar por WhatsApp
+                  </a>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+        <footer class="slide slide-4 footer" data-index="3" id="contacto">
+          <div class="footer__content">
+            <!-- Logo -->
+            <div class="footer__logo-box">
+              <img src="assets/logo-ynelcap.png" alt="YNELCAP" />
+              <span class="footer__slogan" data-i18n="footer.slogan"
+                >Ingeniería & Gestión de Riesgos</span
+              >
+            </div>
+
+            <!-- Navegación -->
+            <nav class="footer__nav">
+              <ul>
+                <li><a href="index.html" data-i18n="fnav.inicio">Inicio</a></li>
+                <li>
+                  <a href="#" data-slide="1" data-i18n="fnav.about">Nosotros</a>
+                </li>
+                <li>
+                  <a href="#" data-slide="2" data-i18n="fnav.services"
+                    >Servicios</a
+                  >
+                </li>
+              </ul>
+            </nav>
+
+            <!-- Información -->
+            <div class="footer__info">
+              <p>
+                <strong data-i18n="footer.locationlabel">Ubicación:</strong
+                ><br />
+                <span data-i18n="footer.locationvalue"
+                  >Catacaos, Piura - Perú</span
+                >
+              </p>
+              <p>
+                <strong data-i18n="footer.gmaillabel">Email:</strong><br />
+                <span>ventas@ynelcap.com</span>
+              </p>
+              <p>
+                <strong data-i18n="footer.weblabel">Web:</strong><br />
+                <span>www.ynelcap.com</span>
+              </p>
+            </div>
+          </div>
+
+          <!-- Franja inferior -->
+          <div class="footer__bottom">
+            © 2025 YNELCAP. Todos los derechos reservados.
+          </div>
+        </footer>
+      </div>
+    </main>
+    <div class="modal" id="serviceModal">
+      <div class="modal__overlay"></div>
+
+      <div class="modal__content">
+        <button class="modal__close">&times;</button>
+
+        <img class="modal__image" src="" alt="Servicio" />
+
+        <h3 class="modal__title"></h3>
+
+        <p class="modal__text"></p>
+
+        <a
+          class="btn btn--whatsapp modal__whatsapp"
+          target="_blank"
+          data-i18n="modal.wsp"
+        >
+          Consultar por WhatsApp
+        </a>
+      </div>
+    </div>
+    <script src="js/carrusel.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+  <script>
+  const slider = document.querySelector(".slider");
+  const slides = document.querySelectorAll(".slide");
+  const dots = document.querySelectorAll(".dot");
+
+  let currentIndex = 0;
+  let isAnimating = false;
+
+  const isMobile = () => window.innerWidth <= 768;
+
+  function updateSlider() {
+    if (isMobile()) return;
+
+    slider.style.transform = `translateY(-${currentIndex * 100}vh)`;
+
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === currentIndex);
+    });
+
+    dots.forEach((dot, i) => {
+      dot.classList.toggle("active", i === currentIndex);
+    });
+  }
+
+  function goToSlide(index) {
+    if (isMobile()) return;
+    if (index < 0 || index >= slides.length || isAnimating) return;
+
+    isAnimating = true;
+    currentIndex = index;
+    updateSlider();
+
+    setTimeout(() => {
+      isAnimating = false;
+    }, 900);
+  }
+
+  // 🖥 SOLO DESKTOP → wheel
+  window.addEventListener("wheel", (e) => {
+    if (isMobile() || isAnimating) return;
+
+    if (e.deltaY > 0) {
+      goToSlide(currentIndex + 1);
+    } else {
+      goToSlide(currentIndex - 1);
+    }
+  });
+
+  // 🖥 dots solo desktop
+  dots.forEach((dot) => {
+    dot.addEventListener("click", () => {
+      if (isMobile()) return;
+
+      const index = parseInt(dot.dataset.index);
+      goToSlide(index);
+    });
+  });
+
+  // 🔑 NAVBAR LINKS
+  document.querySelectorAll("[data-slide]").forEach((link) => {
+    link.addEventListener("click", (e) => {
+      const index = parseInt(link.dataset.slide);
+
+      if (!isMobile()) {
+        // 🖥 Desktop → slider
+        e.preventDefault();
+        goToSlide(index);
+      }
+      // 📱 Mobile → deja que el <a href="#id"> haga scroll normal
+    });
+  });
+
+  updateSlider();
+  </script>
+</html>
